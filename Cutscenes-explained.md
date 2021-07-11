@@ -26,3 +26,13 @@ If this is checked, this will be the last step shown to tbe player and the cutsc
 ### Player choices
 If the player should have multiple choices to choose between, these can be selected here. There can be up to 5 choices, and the presence of a choice can be guarded using a condition, which can be based on any variable. For each entry the wording of the step needs to be provided, and which cutscene step the player will go to if that option is chosen. In the cutscene the selection will look like this:
 ![Cutscene choices](https://i.imgur.com/FyLKd85.jpg)
+
+### Change dialog direction
+You can choose if there is dialog, and if there is, if it is on the left or the right. After choosing this, it will remain the same for all next steps, so there is no need to change it for each step.
+
+### Change speaker name
+If the dialog is not 'none', you can set the name of the speaker here. This will appear above the dialog. It does accept variables, like ${trp:player:full}.
+
+### Decoration
+You can change the background image. You can use any of the images that you can pick from the TRP3 profile editor, like {img:Interface\LFGFRAME\LFGIcon-TolDagor:256:256}. You should, however, leave out the {img: and the :256:256}. Similarly an image can be pasted into the "Change Image" box. You can add icons here too, although the icon will need to have Interface\Icons\ in front of it, and again not have the { and the :25} parts. So Interface\Icons\Inv_misc_food_64 would cause it to look like this:
+![Cutscene with icon image](https://i.imgur.com/sS8qGTB.jpg)
