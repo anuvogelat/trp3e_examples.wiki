@@ -36,3 +36,8 @@ If the dialog is not 'none', you can set the name of the speaker here. This will
 ### Decoration
 You can change the background image. You can use any of the images that you can pick from the TRP3 profile editor, like {img:Interface\LFGFRAME\LFGIcon-TolDagor:256:256}. You should, however, leave out the {img: and the :256:256}. Similarly an image can be pasted into the "Change Image" box. You can add icons here too, although the icon will need to have Interface\Icons\ in front of it, and again not have the { and the :25} parts. So Interface\Icons\Inv_misc_food_64 would cause it to look like this:
 ![Cutscene with icon image](https://i.imgur.com/sS8qGTB.jpg)
+
+By clicking "Change" you can change the location and the size of the image, which is useful for icons to make them smaller (the one in the image above was set to 100x100).
+
+### Models
+Here you can change the models used to the left and the right of the cutscene. By using "player" it shows the player model. By using "target" it will show the target model. You can also add the NPC ID (which you can look up on [wowhead](https://www.wowhead.com/npcs)). If you click "Target ID" and you're targeting an NPC, it will copy that NPC's ID. Unfortunately using NPC ID can lead to a model not showing up, as the model needs to be cached in the player's computer before it shows. It is therefore recommended to use the Display ID instead, prepended with DID (as shown in the first example above). The Display ID can be found by looking at he source code page of the wowhead article on a particular NPC, and searching for the text "linksButton.dataset.displayId = <ID>".
