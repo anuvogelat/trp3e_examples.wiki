@@ -48,3 +48,5 @@ A cutscene usually has multiple steps. These steps are tracked here. You can add
 ## Event links
 Event links are a separate tab of the cutscene editor, accessible at the top.
 ![Event links](https://i.imgur.com/YZ50Akm.jpg)
+
+Once you have a workflow, you can link this workflow to one of two events: "On cutscene start" which happens when the cutscene begins, and "On cutscene end" which happens when the cutscene ends. This can be useful if certain variables need to be set before the cutscene begins, but you don't want to do this from the main workflow, or to detect that the player exited the cutscene early for some reason.
