@@ -40,7 +40,10 @@ You can change the background image. You can use any of the images that you can 
 By clicking "Change" you can change the location and the size of the image, which is useful for icons to make them smaller (the one in the image above was set to 100x100).
 
 ### Models
-Here you can change the models used to the left and the right of the cutscene. By using "player" it shows the player model. By using "target" it will show the target model. You can also add the NPC ID (which you can look up on [wowhead](https://www.wowhead.com/npcs)). If you click "Target ID" and you're targeting an NPC, it will copy that NPC's ID. Unfortunately using NPC ID can lead to a model not showing up, as the model needs to be cached in the player's computer before it shows. It is therefore recommended to use the Display ID instead, prepended with DID (as shown in the first example above). The Display ID can be found by looking at he source code page of the wowhead article on a particular NPC, and searching for the text "linksButton.dataset.displayId = <ID>".
+Here you can change the models used to the left and the right of the cutscene. By using "player" it shows the player model. By using "target" it will show the target model. You can also add the NPC ID (which you can look up on [wowhead](https://www.wowhead.com/npcs)). If you click "Target ID" and you're targeting an NPC, it will copy that NPC's ID. Unfortunately using NPC ID can lead to a model not showing up, as the model needs to be cached in the player's computer before it shows. It is therefore recommended to use the Display ID instead, prepended with DID (as shown in the first example above). The Display ID can be found here:
+![How to find the display ID on wowhead](https://i.imgur.com/oDzvfc0.png)
+
+If there are multiple display ID (e.g. female and male models) you may need to add or subtract one to the resulting number.
 
 ## Cutscene steps
 A cutscene usually has multiple steps. These steps are tracked here. You can add new steps, recorder the steps and delete steps. It is easy to overlook that there may be more steps, so make sure to scroll down. The cutscene editor also has a tendency to jump back to the first step each time, so be aware of that before making changes.
