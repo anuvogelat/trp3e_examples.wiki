@@ -41,7 +41,7 @@ By clicking "Change" you can change the location and the size of the image, whic
 
 ### Models
 Here you can change the models used to the left and the right of the cutscene. By using "player" it shows the player model. By using "target" it will show the target model. You can also add the NPC ID (which you can look up on [wowhead](https://www.wowhead.com/npcs)). If you click "Target ID" and you're targeting an NPC, it will copy that NPC's ID. Unfortunately using NPC ID can lead to a model not showing up, as the model needs to be cached in the player's computer before it shows. It is therefore recommended to use the Display ID instead, prepended with DID (as shown in the first example above). The Display ID can be found here:
-![How to find the display ID on wowhead](https://i.imgur.com/oDzvfc0.png)
+![How to find the display ID on wowhead - picture by Seleves](https://i.imgur.com/oDzvfc0.png)
 
 If there are multiple display ID (e.g. female and male models) you may need to add or subtract one to the resulting number.
 
